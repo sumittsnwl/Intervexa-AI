@@ -1,0 +1,21 @@
+# Secrets — NEVER commit these
+.env
+.env.*
+!.env.example
+firebase-credentials.json
+*-credentials.json
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
